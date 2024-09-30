@@ -1,3 +1,3 @@
-```sql
+```yaml
 select * from table1
 ```
