@@ -3,6 +3,6 @@ Links and Resources
 
 ## Code
 
-`sql
+```sql
 select 'hello'
-`
+```
