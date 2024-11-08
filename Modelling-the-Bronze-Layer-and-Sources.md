@@ -1,5 +1,6 @@
 ## Links and Resources
 * dbt source function: https://docs.getdbt.com/reference/dbt-jinja-functions/source
+* adding sources to your DAG: https://docs.getdbt.com/docs/build/sources
 
 
 ## Code Snippets
