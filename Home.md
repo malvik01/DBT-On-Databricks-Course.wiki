@@ -11,4 +11,4 @@ Each page contains the code snippets used in the .sql and .yml files within the 
 * [Modelling the Silver Layer](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Modelling-the-Silver-Layer)
 * [Modelling the Gold Layer](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Modelling-the-Gold-Layer)
 * [Folder Structure and Naming Conventions](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Folder-Structure-and-Naming-Conventions)
-* [Introduction to Properties and Configurations](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Introductions-to-Properties-and-Configurations)
+* [Introduction to Properties and Configurations](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Introduction-to-Properties-and-Configurations)
