@@ -13,4 +13,4 @@ Each page contains the code snippets used in the .sql and .yml files within the 
 * [Folder Structure and Naming Conventions](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Folder-Structure-and-Naming-Conventions)
 * [Introduction to Properties and Configurations](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Introduction-to-Properties-and-Configurations)
 * [Custom Schemas](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Custom-Schemas)
-* [Node Selection Syntax](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Node-Selection-Syntax)
+* [Node Selection](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Node-Selection)
