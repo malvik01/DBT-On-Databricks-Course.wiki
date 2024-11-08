@@ -9,3 +9,4 @@ Each page contains the code snippets used in the .sql and .yml files within the 
 * [Modelling the Bronze Layer and Sources](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Modelling-the-Bronze-Layer-and-Sources)
 * [Source Freshness](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Source-Freshness)
 * [Modelling the Silver Layer](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Modelling-the-Silver-Layer)
+* [Modelling the Gold Layer](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Modelling-the-Gold-Layer)
