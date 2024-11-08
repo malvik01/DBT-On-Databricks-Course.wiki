@@ -1,8 +1,6 @@
 ## Links and Resources
-* dbt compile command: https://docs.getdbt.com/reference/commands/compile
-* dbt run command: https://docs.getdbt.com/reference/commands/run
-* dbt materializations: https://docs.getdbt.com/docs/build/materializations
-* configuring models: https://docs.getdbt.com/docs/configuring-models
+* folder structure: https://docs.getdbt.com/best-practices/how-we-structure/1-guide-overview#guide-structure-overview
+* naming conventions: https://docs.getdbt.com/blog/stakeholder-friendly-model-names
 
 
 ## Project Code
