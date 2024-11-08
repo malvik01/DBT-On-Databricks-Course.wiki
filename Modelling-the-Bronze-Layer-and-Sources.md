@@ -3,7 +3,7 @@
 * adding sources to your DAG: https://docs.getdbt.com/docs/build/sources
 
 
-## Code Snippets
+## Project Code
 >**models/landing_sources.yml**
 ```yml
 version: 2
