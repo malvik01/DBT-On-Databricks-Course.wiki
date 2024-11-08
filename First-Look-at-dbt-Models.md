@@ -5,7 +5,7 @@
 * configuring models: https://docs.getdbt.com/docs/configuring-models
 
 
-## Code Snippets
+## Project Code
 
 >**models/bronze_orders.sql**
 ```sql
