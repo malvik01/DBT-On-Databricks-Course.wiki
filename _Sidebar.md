@@ -6,3 +6,4 @@
 * ### [Modelling the Gold Layer](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Modelling-the-Gold-Layer)
 * ### [Folder Structure and Naming Conventions](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Folder-Structure-and-Naming-Conventions)
 * ### [Introduction to Properties and Configurations](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Introduction-to-Properties-and-Configurations)
+* ### [Custom Schemas] (https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Custom-Schemas)
