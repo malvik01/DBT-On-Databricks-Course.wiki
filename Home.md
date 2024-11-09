@@ -25,4 +25,4 @@ Each page contains the code snippets used in the .sql and .yml files within the 
 * [Seeds](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Seeds)
 * [Analyses](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Analyses)
 
-
+>#### Jinja, Functions, Macros and Packages
