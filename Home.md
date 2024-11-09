@@ -20,6 +20,6 @@ Each page contains the code snippets used in the .sql and .yml files within the 
 * [Generic Tests on Models](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Generic-Tests-on-Models)
 * [Singular Tests](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Singular-Tests)
 * [dbt Build](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/dbt-Build)
-
+* [Seeds](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Seeds)
 
 
