@@ -3,7 +3,7 @@
 * naming conventions: https://docs.getdbt.com/blog/stakeholder-friendly-model-names
 
 
-## Project Code
+## Project Code (committed changes)
 
 >**models/sources/landing_sources.yml**
 ```yml
