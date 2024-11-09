@@ -4,7 +4,7 @@ Each page contains the code snippets used in the .sql and .yml files within the 
 
 
 
->#### dbt Cloud Introduction and Resource Set Up
+>#### Models
 * [First look at dbt Models](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/First-Look-at-dbt-Models)
 * [Modelling the Bronze Layer and Sources](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Modelling-the-Bronze-Layer-and-Sources)
 * [Source Freshness](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Source-Freshness)
