@@ -30,7 +30,7 @@ models:
     +materialized: table #updated
 ```
 
-## Project Code (uncommited changes)
+## Project Code (uncommitted changes)
 >**models/gold_daily_sales.sql**
 ```yml
 
