@@ -1,31 +1,24 @@
+## Links and Resources
+* jinja for loop variables: https://jinja.palletsprojects.com/en/stable/templates/#for
+
 ## Project Code (uncommitted changes)
 >**analyses/jinja_demos.sql**
 ```sql
-{% set temperature = 5 %}
+{% set names = ['id', 'quantity', 'unit_price' %}
 
-{% if temperature > 20 %}
-It is hot
-{% else %}
-It is not hot
-{% endif %}
+{% for name in names %}
+  {{ name }}
+{% endfor %}
 ```
 ```sql
-{% set temperature = 30 %}
+{%- set names = ['id', 'quantity', 'unit_price' -%}
 
-{% if temperature > 20 %}
-{{ 'It is hot' }}
-{% else %}
-{{ 'It is not hot' }}
-{% endif %}
-```
-```sql
-{%- set temperature = 30 -%}
-
-{%- if temperature > -10 -%}
-{{ 'It is hot' }}
-{%- elif temperature < 0 -%}
-{{ 'It is freezing' }}
-{%- else -%}
-{{ 'It is not hot' }}
-{%- endif -%}
+SELECT 
+{% for name in names %}
+  {{ name }}
+  {%- if not loop.last -%}
+   ,
+  {%- endif -%}
+{%- endfor %}
+FROM table
 ```
