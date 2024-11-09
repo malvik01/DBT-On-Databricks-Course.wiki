@@ -18,3 +18,5 @@
 ## Seeds and Analyses
 * ### [Seeds](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Seeds)
 * ### [Analyses](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Analyses)
+
+## Jinja, Functions, Macros and Packages
