@@ -52,7 +52,7 @@ models:
 {%- endmacro %}
 ```
 
-## Project Code (uncommited changes)
+## Project Code (uncommitted changes)
 
 >**models/gold/gold_properties.yml**
 ```yml
