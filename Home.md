@@ -30,3 +30,4 @@ Each page contains the code snippets used in the .sql and .yml files within the 
 * [Variables in Jinja](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Variables-in-Jinja)
 * [IF Condition](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/IF-Condition)
 * [For Loops](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/For-Loops)
+* [Functions](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Functions)
