@@ -3,7 +3,7 @@
 * date_format function: https://learn.microsoft.com/en-us/azure/databricks/sql/language-manual/functions/date_format
 
 
-## Project Code
+## Project Code (committed changes)
 >**models/silver_orders.sql**
 ```sql
 SELECT
