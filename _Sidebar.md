@@ -26,3 +26,4 @@
 * ### [For Loops](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/For-Loops)
 * ### [Functions](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Functions)
 * ### [Macros](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Macros)
+* ### [Packages](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Packages)
