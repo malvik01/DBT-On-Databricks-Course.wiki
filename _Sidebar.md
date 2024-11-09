@@ -12,3 +12,4 @@
 ## Generic and Singular Tests
 * ### [Generic Tests on Sources](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Generic-Tests-on-Sources)
 * ### [Generic Tests on Models](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Generic-Tests-on-Models)
+* ### [Singular Tests](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Singular-Tests)
