@@ -21,3 +21,4 @@
 
 ## Jinja, Functions, Macros and Packages
 * ### [Introduction to Jinja Syntax](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Introduction-to-Jinja-Syntax)
+* ### [Variables in Jinja](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Variables-in-Jinja)
