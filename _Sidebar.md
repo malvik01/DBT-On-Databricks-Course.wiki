@@ -10,3 +10,4 @@
 * ### [Node Selection](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Node-Selection)
 
 ## Generic and Singular Tests
+* ### [Generic Tests on Sources)](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Generic-Tests-on-Sources)
