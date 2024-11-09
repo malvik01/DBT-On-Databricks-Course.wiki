@@ -2,7 +2,7 @@
 * node selection syntax: https://docs.getdbt.com/reference/node-selection/syntax
 
 
-## Project Code
+## Project Code (committed changes)
 >**models/bronze/bronze_users.sql**
 ```sql
 {{
