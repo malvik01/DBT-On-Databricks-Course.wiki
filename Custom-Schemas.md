@@ -2,7 +2,7 @@
 * custom schemas: https://docs.getdbt.com/docs/build/custom-schemas#how-does-dbt-generate-a-models-schema-name
 
 
-## Project Code (commited changes)
+## Project Code (committed changes)
 >**dbt_project.yml**
 ```yml
 name: 'dbt_databricks_project'
