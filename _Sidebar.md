@@ -23,3 +23,4 @@
 * ### [Introduction to Jinja Syntax](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Introduction-to-Jinja-Syntax)
 * ### [Variables in Jinja](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Variables-in-Jinja)
 * ### [IF Condition](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/IF-Condition)
+* ### [For Loops](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/For-Loops)
