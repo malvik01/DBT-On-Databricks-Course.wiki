@@ -1,4 +1,4 @@
-## Project Code
+## Project Code (committed changes)
 >**models/gold_daily_sales.sql**
 ```sql
 SELECT
