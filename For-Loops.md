@@ -14,7 +14,7 @@
 {%- set names = ['id', 'quantity', 'unit_price' -%}
 
 SELECT 
-{% for name in names %}
+{%- for name in names %}
   {{ name }}
   {%- if not loop.last -%}
    ,
