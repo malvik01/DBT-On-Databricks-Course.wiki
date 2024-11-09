@@ -2,7 +2,7 @@
 * properties: https://docs.getdbt.com/reference/model-properties
 * model configurations: https://docs.getdbt.com/reference/model-configs
 
-## Project Code (commited changes)
+## Project Code (committed changes)
 >**models/gold_daily_sales.sql**
 ```yml
 
