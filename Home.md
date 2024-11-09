@@ -26,3 +26,4 @@ Each page contains the code snippets used in the .sql and .yml files within the 
 * [Analyses](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Analyses)
 
 >#### Jinja, Functions, Macros and Packages
+* [Introduction to Jinja Syntax](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Introduction-to-Jinja-Syntax)
