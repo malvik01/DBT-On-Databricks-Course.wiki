@@ -15,3 +15,4 @@
 * ### [Singular Tests](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Singular-Tests)
 * ### [dbt Build](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/dbt-Build)
 * ### [Seeds](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Seeds)
+* ### [Analyses](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Analyses)
