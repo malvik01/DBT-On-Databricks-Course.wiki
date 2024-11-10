@@ -37,3 +37,4 @@
 * ### [Snapshots and SCD Type 2](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Snapshots-and-SCD-Type-2)
 
 ## Advanced Testing
+* ### [Additional Test Configurations](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Additional-Test-Configurations)
