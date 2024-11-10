@@ -20,7 +20,7 @@ version: 2
 
 sources:
   - name: landing
-    database: "{{ env_var('DBT_CATALOG') }}"
+    database: dbt_project_catalog
     schema: landing  
     tables:
       - name: orders
