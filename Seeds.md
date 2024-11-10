@@ -40,7 +40,7 @@ models:
       +materialized: table
       +schema: silver
     gold:
-      +materialized: view
+      +materialized: table
       +schema: gold
 
 seeds:
