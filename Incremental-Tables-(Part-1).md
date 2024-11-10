@@ -93,13 +93,6 @@ sources:
 ```
 >**models/bronze/bronze_orders**
 ```sql
-SELECT
-* 
-FROM
-{{ source('landing','orders_incremental') }}
-```
-
-```sql
 {{
   config(
          materialized = 'incremental'
@@ -108,7 +101,7 @@ FROM
 SELECT
 *
 FROM 
-{{ source('landing', 'orders') }}
+{{ source('landing', 'orders_incremental') }}
 
 {% if is_incremental() %}
 where created_at > (select coalesce(max(created_at),'1900-01-01') from {{ this }})
