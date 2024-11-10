@@ -50,3 +50,4 @@ Each page contains the code snippets used in the .sql and .yml files within the 
 * [Unit Testing Demo](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Unit-Testing-Demo)
 
 >#### Merging our Changes to Main
+* [Merging our Changes to Main](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Merging-our-Changes-to-Main)
