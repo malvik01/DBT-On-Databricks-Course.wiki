@@ -34,3 +34,4 @@
 * ### [Incremental Tables (Part 2)](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Incremental-Tables-(Part-2))
 * ### [Common Table Expressions (CTEs)](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Common-Table-Expressions-(CTEs))
 * ### [Ephemeral](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Ephemeral)
+* ### [Snapshots and SCD Type 2](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Snapshots-and-SCD-Type-2)
