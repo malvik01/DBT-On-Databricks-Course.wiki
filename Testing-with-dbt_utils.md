@@ -12,6 +12,9 @@ sources:
     schema: landing  
     tables:
       - name: orders
+        tests:
+         - dbt_utils.expression_is_true:
+            expression: "quantity >0 and unit_price >=0"
         columns:
           - name: id
             tests:
