@@ -91,7 +91,7 @@ sources:
                  config:
                   severity: warn
 ```
->**models/bronze/bronze_orders**
+>**models/bronze/bronze_orders.sql**
 ```sql
 {{
   config(
