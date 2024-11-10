@@ -39,3 +39,4 @@
 ## Advanced Testing
 * ### [Additional Test Configurations](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Additional-Test-Configurations)
 * ### [Custom Generic Tests](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Custom-Generic-Tests)
+* ### [Testing with dbt_utils](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Testing-with-dbt_utils)
