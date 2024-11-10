@@ -42,3 +42,5 @@
 * ### [Testing with dbt_utils](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Testing-with-dbt_utils)
 * ### [Testing with dbt_expectations](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Testing-with-dbt_expectations)
 * ### [Unit Testing Demo](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Unit-Testing-Demo)
+
+## Merging our Changes to Main
