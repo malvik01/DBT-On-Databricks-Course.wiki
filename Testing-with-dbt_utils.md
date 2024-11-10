@@ -2,7 +2,7 @@
 * dbt_utils: https://hub.getdbt.com/dbt-labs/dbt_utils/latest/
 
 ## Project Code (uncommitted changes)
->**models/landing/landing_sources.yml**
+>**models/sources/landing_sources.yml**
 ```yml
 version: 2
 
