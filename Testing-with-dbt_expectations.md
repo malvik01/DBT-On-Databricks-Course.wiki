@@ -1,5 +1,5 @@
 ## Links and Resources
-* dbt_utils: https://hub.getdbt.com/dbt-labs/dbt_utils/latest/
+* dbt_expectations: https://hub.getdbt.com/dbt-labs/dbt_expectations/latest/
 
 ## Project Code (uncommitted changes)
 >**packages.yml**
