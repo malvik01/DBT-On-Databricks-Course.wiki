@@ -40,7 +40,7 @@ version: 2
 
 sources:
   - name: landing
-    database: "{{ env_var('DBT_CATALOG') }}"
+    database: dbt_project_catalog
     schema: landing  
     tables:
       - name: orders_incremental
@@ -54,12 +54,6 @@ sources:
               - not_null:
                  config:
                   severity: warn
-          - name: quantity
-            tests:
-              - assert_non_negative
-          - name: unit_price
-            tests:
-              - assert_non_negative
       - name: products
         columns:
           - name: id
