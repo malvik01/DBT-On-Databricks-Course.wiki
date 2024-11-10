@@ -30,3 +30,4 @@
 
 ## Materializations in dbt
 * ### [Tables and Views (Recap)](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Tables-and-Views-(Recap))
+* ### [Incremental Tables (Part 1)](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Incremental-Tables-(Part-1))
