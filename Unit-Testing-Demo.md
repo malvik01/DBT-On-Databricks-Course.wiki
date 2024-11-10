@@ -1,7 +1,7 @@
 ## Links and Resources
 * unit tests: https://docs.getdbt.com/docs/build/unit-tests
 
-## Project Code (uncommitted changes)
+## Project Code (committed changes)
 >**models/silver/_silver.yml**
 ```yml
 version: 2
