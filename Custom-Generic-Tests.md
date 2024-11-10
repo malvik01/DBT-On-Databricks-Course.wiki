@@ -14,7 +14,7 @@ WHERE {{ column_name }} <0
 {% endtest %}
 ```
 
->**models/landing/landing_sources.yml**
+>**models/sources/landing_sources.yml**
 ```sql
 version: 2
 
