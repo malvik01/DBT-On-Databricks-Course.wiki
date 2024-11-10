@@ -1,6 +1,3 @@
-## Links and Resources
-* jinja for loop variables: https://jinja.palletsprojects.com/en/stable/templates/#for
-
 ## Project Code (uncommitted changes)
 >**dbt_project.yml**
 ```yml
