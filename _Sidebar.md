@@ -28,5 +28,5 @@
 * ### [Macros](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Macros)
 * ### [Packages](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Packages)
 
->#### Materializations in dbt
+## Materializations in dbt
 * ### [Tables and Views (Recap)](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Tables-and-Views-(Recap))
