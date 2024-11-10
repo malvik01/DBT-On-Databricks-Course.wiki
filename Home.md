@@ -44,3 +44,4 @@ Each page contains the code snippets used in the .sql and .yml files within the 
 
 >#### Advanced Testing
 * [Additional Test Configurations](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Additional-Test-Configurations)
+* [Custom Generic Tests](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Custom-Generic-Tests)
