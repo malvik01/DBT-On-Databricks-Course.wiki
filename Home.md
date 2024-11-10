@@ -39,3 +39,4 @@ Each page contains the code snippets used in the .sql and .yml files within the 
 * [Incremental Tables (Part 1)](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Incremental-Tables-(Part-1))
 * [Incremental Tables (Part 2)](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Incremental-Tables-(Part-2))
 * [Common Table Expressions (CTEs)](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Common-Table-Expressions-(CTEs))
+* [Ephemeral](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Ephemeral)
