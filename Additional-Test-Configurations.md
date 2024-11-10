@@ -2,7 +2,7 @@
 * data test configurations: https://docs.getdbt.com/reference/data-test-configs
 
 ## Databricks SQL Code
->**orders_incremental ddl code**
+>**general queries**
 ```sql
 select * from dbt_project_catalog.bronze.products_snapshot where id = 200;
 ```
