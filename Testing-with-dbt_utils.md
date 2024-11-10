@@ -1,0 +1,63 @@
+## Links and Resources
+* dbt_utils: https://hub.getdbt.com/dbt-labs/dbt_utils/latest/
+
+## Project Code (uncommitted changes)
+>**models/landing/landing_sources.yml**
+```yml
+version: 2
+
+sources:
+  - name: landing
+    database: dbt_project_catalog
+    schema: landing  
+    tables:
+      - name: orders
+        columns:
+          - name: id
+            tests:
+              - unique:
+                 config:
+                  severity: warn
+              - not_null:
+                 config:
+                  severity: warn
+          - name: quantity
+            tests:
+              - dbt_utils.expression_is_true:
+                 expression: ">=0"
+          - name: unit_price
+            tests:
+              - dbt_utils.expression_is_true:
+                 expression: ">=0"
+      - name: products
+        columns:
+          - name: id
+            tests:
+              - unique:
+                 config:
+                  severity: warn
+              - not_null:
+                 config:
+                  severity: warn
+      - name: reviews
+        columns:
+          - name: id
+            tests:
+              - unique:
+                 config:
+                  severity: warn
+              - not_null:
+                 config:
+                  severity: warn
+      - name: users
+        columns:
+          - name: id
+            tests:
+              - unique:
+                 config:
+                  severity: warn
+              - not_null:
+                 config:
+                  severity: warn
+```
+
