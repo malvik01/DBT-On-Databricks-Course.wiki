@@ -17,7 +17,7 @@ select * from dbt_project_yml.bronze.bronze_orders where id = 2000;
 ```
 
 ## Project Code (uncommitted changes)
->**models/bronze/bronze_orders**
+>**models/bronze/bronze_orders.sql**
 ```sql
 {{
   config(
@@ -36,7 +36,7 @@ where created_at > (select coalesce(max(created_at),'1900-01-01') from {{ this }
 
 ```
 ## Project Code (committed changes)
->**models/bronze/bronze_orders**
+>**models/bronze/bronze_orders.sql**
 ```sql
 {{
   config(
