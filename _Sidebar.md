@@ -52,3 +52,6 @@
 * ### [Environment Variables](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Environment-Variables)
 * ### [Adding Descriptions to the Documentation](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Adding-Descriptions-to-the-Documentation)
 * ### [Hooks](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Hooks)
+
+## dbt Core
+* ### [Initializing our dbt Project](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Initializing-our-dbt-Project)
