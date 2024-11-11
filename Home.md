@@ -51,3 +51,6 @@ Each page contains the code snippets used in the .sql and .yml files within the 
 
 >#### Merging our Changes to Main
 * [Merging our Changes to Main](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Merging-our-Changes-to-Main)
+
+>#### Deployment
+* [Adding a Landing Schema to our Prod Catalog](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Adding-a-Landing-Schema-to-our-Prod-Catalog)
