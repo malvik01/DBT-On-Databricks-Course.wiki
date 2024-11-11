@@ -54,3 +54,4 @@ Each page contains the code snippets used in the .sql and .yml files within the 
 
 >#### Deployment
 * [Adding a Landing Schema to our Prod Catalog](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Adding-a-Landing-Schema-to-our-Prod-Catalog)
+* [Target Variables](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Target-Variables)
