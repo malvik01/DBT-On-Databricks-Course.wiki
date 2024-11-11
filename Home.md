@@ -62,3 +62,4 @@ Each page contains the code snippets used in the .sql and .yml files within the 
 >#### dbt Core
 * [Initializing our dbt Project](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/Initializing-our-dbt-Project)
 * [dbt Core Demo - Building dbt Projects Locally](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/dbt-Core-Demo-%E2%80%90-Building-dbt-Projects-Locally)
+* [dbt Core Demo - Adding a Prod Target Environment](https://github.com/malvik01/DBT-On-Databricks-Course/wiki/dbt-Core-Demo-%E2%80%90-Adding-a-Prod-Target-Environment)
